@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-11-30T08:27:35+00:00",
+ "generated_utc": "2026-11-30T22:38:31+00:00",
  "start_date": "2026-07-07",
- "snapshots": 52,
+ "snapshots": 53,
  "rules": {
   "price_alert_pct": 2.0,
   "news_spike": 5
@@ -10,8 +10,8 @@
   {
    "ticker": "WDS",
    "name": "Woodside Energy",
-   "price": 20.68,
-   "avg": 22.12,
+   "price": 20.86,
+   "avg": 22.11,
    "history": [
     {
      "date": "2026-07-07",
@@ -420,16 +420,20 @@
     {
      "date": "2026-11-27",
      "close": 20.68
+    },
+    {
+     "date": "2026-11-30",
+     "close": 20.86
     }
    ],
-   "pct_vs_avg": -6.51,
-   "pct_vs_last": 0.0
+   "pct_vs_avg": -5.65,
+   "pct_vs_last": 0.87
   },
   {
    "ticker": "SHEL",
    "name": "Shell",
-   "price": 95.47,
-   "avg": 93.83,
+   "price": 95.8,
+   "avg": 93.85,
    "history": [
     {
      "date": "2026-07-07",
@@ -838,17 +842,21 @@
     {
      "date": "2026-11-27",
      "close": 95.47
+    },
+    {
+     "date": "2026-11-30",
+     "close": 95.8
     }
    ],
-   "pct_vs_avg": 1.75,
-   "pct_vs_last": 0.0
+   "pct_vs_avg": 2.08,
+   "pct_vs_last": 0.35
   }
  ],
  "topics": [
   {
    "topic": "LNG production offshore",
-   "count": 34,
-   "delta": -42,
+   "count": 75,
+   "delta": 41,
    "trend": [
     {
      "timestamp": "2026-11-03 10:30:21",
@@ -1052,14 +1060,18 @@
     },
     {
      "timestamp": "2026-11-30 08:27:35",
-     "count": 34
+     "count": 34.0
+    },
+    {
+     "timestamp": "2026-11-30 22:38:31",
+     "count": 75
     }
    ]
   },
   {
    "topic": "gas accident 2026",
-   "count": 33,
-   "delta": 0,
+   "count": 88,
+   "delta": 55,
    "trend": [
     {
      "timestamp": "2026-11-03 10:30:21",
@@ -1263,14 +1275,18 @@
     },
     {
      "timestamp": "2026-11-30 08:27:35",
-     "count": 33
+     "count": 33.0
+    },
+    {
+     "timestamp": "2026-11-30 22:38:31",
+     "count": 88
     }
    ]
   },
   {
    "topic": "communities strike oil",
-   "count": 33,
-   "delta": -37,
+   "count": 72,
+   "delta": 39,
    "trend": [
     {
      "timestamp": "2026-11-03 10:30:21",
@@ -1474,7 +1490,11 @@
     },
     {
      "timestamp": "2026-11-30 08:27:35",
-     "count": 33
+     "count": 33.0
+    },
+    {
+     "timestamp": "2026-11-30 22:38:31",
+     "count": 72
     }
    ]
   },
@@ -1685,6 +1705,10 @@
     },
     {
      "timestamp": "2026-11-30 08:27:35",
+     "count": 0.0
+    },
+    {
+     "timestamp": "2026-11-30 22:38:31",
      "count": 0
     }
    ]
@@ -1692,7 +1716,7 @@
   {
    "topic": "wael sawan australia",
    "count": 10,
-   "delta": 1,
+   "delta": 0,
    "trend": [
     {
      "timestamp": "2026-11-03 10:30:21",
@@ -1888,12 +1912,31 @@
     },
     {
      "timestamp": "2026-11-30 08:27:35",
+     "count": 10.0
+    },
+    {
+     "timestamp": "2026-11-30 22:38:31",
      "count": 10
     }
    ]
   }
  ],
  "alerts": [
+  {
+   "timestamp": "2026-11-30 22:38:31",
+   "kind": "news",
+   "text": "News spike: 'LNG production offshore' grew by 41 articles (34 \u2192 75)"
+  },
+  {
+   "timestamp": "2026-11-30 22:38:31",
+   "kind": "news",
+   "text": "News spike: 'gas accident 2026' grew by 55 articles (33 \u2192 88)"
+  },
+  {
+   "timestamp": "2026-11-30 22:38:31",
+   "kind": "news",
+   "text": "News spike: 'communities strike oil' grew by 39 articles (33 \u2192 72)"
+  },
   {
    "timestamp": "2026-11-27 23:28:49",
    "kind": "price",
@@ -1978,21 +2021,6 @@
    "timestamp": "2026-11-05 10:58:56",
    "kind": "price",
    "text": "WDS moved -3.80% since the last check (now $21.51)"
-  },
-  {
-   "timestamp": "2026-11-05 10:58:56",
-   "kind": "price",
-   "text": "SHEL moved -2.25% since the last check (now $101.86)"
-  },
-  {
-   "timestamp": "2026-11-05 01:28:39",
-   "kind": "price",
-   "text": "WDS moved +4.68% since the last check (now $22.36)"
-  },
-  {
-   "timestamp": "2026-11-05 01:28:39",
-   "kind": "price",
-   "text": "SHEL moved +2.83% since the last check (now $104.2)"
   }
  ]
 }
