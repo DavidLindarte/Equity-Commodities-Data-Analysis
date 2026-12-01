@@ -1,5 +1,10 @@
 [
  {
+  "timestamp": "2026-12-01 16:08:47",
+  "kind": "price",
+  "text": "WDS moved +6.04% since the last check (now $22.12)"
+ },
+ {
   "timestamp": "2026-11-30 22:38:31",
   "kind": "news",
   "text": "News spike: 'LNG production offshore' grew by 41 articles (34 \u2192 75)"
