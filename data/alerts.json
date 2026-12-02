@@ -1,5 +1,20 @@
 [
  {
+  "timestamp": "2026-12-02 15:08:32",
+  "kind": "price",
+  "text": "WDS moved +2.35% since the last check (now $22.64)"
+ },
+ {
+  "timestamp": "2026-12-02 15:08:32",
+  "kind": "price",
+  "text": "SHEL moved +2.51% since the last check (now $99.84)"
+ },
+ {
+  "timestamp": "2026-12-02 15:08:32",
+  "kind": "news",
+  "text": "News spike: 'gas accident 2026' grew by 69 articles (31 \u2192 100)"
+ },
+ {
   "timestamp": "2026-12-01 16:08:47",
   "kind": "price",
   "text": "WDS moved +6.04% since the last check (now $22.12)"
