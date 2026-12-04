@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-04T09:42:19+00:00",
+ "generated_utc": "2026-12-04T20:53:45+00:00",
  "start_date": "2026-07-07",
- "snapshots": 57,
+ "snapshots": 58,
  "rules": {
   "price_alert_pct": 2.0,
   "news_spike": 5
@@ -10,7 +10,7 @@
   {
    "ticker": "WDS",
    "name": "Woodside Energy",
-   "price": 22.12,
+   "price": 22.06,
    "avg": 22.11,
    "history": [
     {
@@ -436,16 +436,20 @@
     {
      "date": "2026-12-03",
      "close": 22.12
+    },
+    {
+     "date": "2026-12-04",
+     "close": 22.06
     }
    ],
-   "pct_vs_avg": 0.05,
-   "pct_vs_last": -0.49
+   "pct_vs_avg": -0.23,
+   "pct_vs_last": -0.27
   },
   {
    "ticker": "SHEL",
    "name": "Shell",
-   "price": 97.73,
-   "avg": 93.97,
+   "price": 97.93,
+   "avg": 94.01,
    "history": [
     {
      "date": "2026-07-07",
@@ -870,17 +874,21 @@
     {
      "date": "2026-12-03",
      "close": 97.73
+    },
+    {
+     "date": "2026-12-04",
+     "close": 97.93
     }
    ],
-   "pct_vs_avg": 4.0,
-   "pct_vs_last": -0.06
+   "pct_vs_avg": 4.17,
+   "pct_vs_last": 0.2
   }
  ],
  "topics": [
   {
    "topic": "LNG production offshore",
-   "count": 73,
-   "delta": 0,
+   "count": 75,
+   "delta": 2,
    "trend": [
     {
      "timestamp": "2026-11-03 10:30:21",
@@ -1104,14 +1112,18 @@
     },
     {
      "timestamp": "2026-12-04 09:42:19",
-     "count": 73
+     "count": 73.0
+    },
+    {
+     "timestamp": "2026-12-04 20:53:45",
+     "count": 75
     }
    ]
   },
   {
    "topic": "gas accident 2026",
    "count": 100,
-   "delta": 67,
+   "delta": 0,
    "trend": [
     {
      "timestamp": "2026-11-03 10:30:21",
@@ -1335,14 +1347,18 @@
     },
     {
      "timestamp": "2026-12-04 09:42:19",
+     "count": 100.0
+    },
+    {
+     "timestamp": "2026-12-04 20:53:45",
      "count": 100
     }
    ]
   },
   {
    "topic": "communities strike oil",
-   "count": 31,
-   "delta": 2,
+   "count": 74,
+   "delta": 43,
    "trend": [
     {
      "timestamp": "2026-11-03 10:30:21",
@@ -1566,7 +1582,11 @@
     },
     {
      "timestamp": "2026-12-04 09:42:19",
-     "count": 31
+     "count": 31.0
+    },
+    {
+     "timestamp": "2026-12-04 20:53:45",
+     "count": 74
     }
    ]
   },
@@ -1797,6 +1817,10 @@
     },
     {
      "timestamp": "2026-12-04 09:42:19",
+     "count": 0.0
+    },
+    {
+     "timestamp": "2026-12-04 20:53:45",
      "count": 0
     }
    ]
@@ -2020,12 +2044,21 @@
     },
     {
      "timestamp": "2026-12-04 09:42:19",
+     "count": 7.0
+    },
+    {
+     "timestamp": "2026-12-04 20:53:45",
      "count": 7
     }
    ]
   }
  ],
  "alerts": [
+  {
+   "timestamp": "2026-12-04 20:53:45",
+   "kind": "news",
+   "text": "News spike: 'communities strike oil' grew by 43 articles (31 \u2192 74)"
+  },
   {
    "timestamp": "2026-12-04 09:42:19",
    "kind": "news",
@@ -2120,11 +2153,6 @@
    "timestamp": "2026-11-20 20:24:25",
    "kind": "news",
    "text": "News spike: 'gas accident 2026' grew by 67 articles (33 \u2192 100)"
-  },
-  {
-   "timestamp": "2026-11-19 20:40:05",
-   "kind": "news",
-   "text": "News spike: 'LNG production offshore' grew by 41 articles (34 \u2192 75)"
   }
  ]
 }
