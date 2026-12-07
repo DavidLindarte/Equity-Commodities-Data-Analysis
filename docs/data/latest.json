@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-05T02:55:32+00:00",
+ "generated_utc": "2026-12-07T08:17:59+00:00",
  "start_date": "2026-07-07",
- "snapshots": 59,
+ "snapshots": 60,
  "rules": {
   "price_alert_pct": 2.0,
   "news_spike": 5
@@ -443,7 +443,7 @@
     }
    ],
    "pct_vs_avg": -0.18,
-   "pct_vs_last": 0.05
+   "pct_vs_last": 0.0
   },
   {
    "ticker": "SHEL",
@@ -881,14 +881,14 @@
     }
    ],
    "pct_vs_avg": 4.11,
-   "pct_vs_last": -0.06
+   "pct_vs_last": 0.0
   }
  ],
  "topics": [
   {
    "topic": "LNG production offshore",
-   "count": 74,
-   "delta": -1,
+   "count": 76,
+   "delta": 2,
    "trend": [
     {
      "timestamp": "2026-11-03 10:30:21",
@@ -1120,7 +1120,11 @@
     },
     {
      "timestamp": "2026-12-05 02:55:32",
-     "count": 74
+     "count": 74.0
+    },
+    {
+     "timestamp": "2026-12-07 08:17:59",
+     "count": 76
     }
    ]
   },
@@ -1359,6 +1363,10 @@
     },
     {
      "timestamp": "2026-12-05 02:55:32",
+     "count": 100.0
+    },
+    {
+     "timestamp": "2026-12-07 08:17:59",
      "count": 100
     }
    ]
@@ -1366,7 +1374,7 @@
   {
    "topic": "communities strike oil",
    "count": 75,
-   "delta": 1,
+   "delta": 0,
    "trend": [
     {
      "timestamp": "2026-11-03 10:30:21",
@@ -1598,6 +1606,10 @@
     },
     {
      "timestamp": "2026-12-05 02:55:32",
+     "count": 75.0
+    },
+    {
+     "timestamp": "2026-12-07 08:17:59",
      "count": 75
     }
    ]
@@ -1837,14 +1849,18 @@
     },
     {
      "timestamp": "2026-12-05 02:55:32",
+     "count": 0.0
+    },
+    {
+     "timestamp": "2026-12-07 08:17:59",
      "count": 0
     }
    ]
   },
   {
    "topic": "wael sawan australia",
-   "count": 7,
-   "delta": 0,
+   "count": 8,
+   "delta": 1,
    "trend": [
     {
      "timestamp": "2026-11-03 10:30:21",
@@ -2068,7 +2084,11 @@
     },
     {
      "timestamp": "2026-12-05 02:55:32",
-     "count": 7
+     "count": 7.0
+    },
+    {
+     "timestamp": "2026-12-07 08:17:59",
+     "count": 8
     }
    ]
   }
