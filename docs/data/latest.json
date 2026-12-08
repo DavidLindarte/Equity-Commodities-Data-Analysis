@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-07T22:54:53+00:00",
+ "generated_utc": "2026-12-08T10:57:35+00:00",
  "start_date": "2026-07-07",
- "snapshots": 61,
+ "snapshots": 62,
  "rules": {
   "price_alert_pct": 2.0,
   "news_spike": 5
@@ -447,7 +447,7 @@
     }
    ],
    "pct_vs_avg": 0.63,
-   "pct_vs_last": 0.86
+   "pct_vs_last": 0.0
   },
   {
    "ticker": "SHEL",
@@ -889,7 +889,7 @@
     }
    ],
    "pct_vs_avg": 5.21,
-   "pct_vs_last": 1.11
+   "pct_vs_last": 0.0
   }
  ],
  "topics": [
@@ -898,10 +898,6 @@
    "count": 76,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-03 10:30:21",
-     "count": 77.0
-    },
     {
      "timestamp": "2026-11-04 01:24:12",
      "count": 77.0
@@ -1136,6 +1132,10 @@
     },
     {
      "timestamp": "2026-12-07 22:54:53",
+     "count": 76.0
+    },
+    {
+     "timestamp": "2026-12-08 10:57:35",
      "count": 76
     }
    ]
@@ -1145,10 +1145,6 @@
    "count": 100,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-03 10:30:21",
-     "count": 34.0
-    },
     {
      "timestamp": "2026-11-04 01:24:12",
      "count": 100.0
@@ -1383,19 +1379,19 @@
     },
     {
      "timestamp": "2026-12-07 22:54:53",
+     "count": 100.0
+    },
+    {
+     "timestamp": "2026-12-08 10:57:35",
      "count": 100
     }
    ]
   },
   {
    "topic": "communities strike oil",
-   "count": 74,
-   "delta": -1,
+   "count": 76,
+   "delta": 2,
    "trend": [
-    {
-     "timestamp": "2026-11-03 10:30:21",
-     "count": 70.0
-    },
     {
      "timestamp": "2026-11-04 01:24:12",
      "count": 26.0
@@ -1630,7 +1626,11 @@
     },
     {
      "timestamp": "2026-12-07 22:54:53",
-     "count": 74
+     "count": 74.0
+    },
+    {
+     "timestamp": "2026-12-08 10:57:35",
+     "count": 76
     }
    ]
   },
@@ -1639,10 +1639,6 @@
    "count": 0,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-03 10:30:21",
-     "count": 0.0
-    },
     {
      "timestamp": "2026-11-04 01:24:12",
      "count": 0.0
@@ -1877,6 +1873,10 @@
     },
     {
      "timestamp": "2026-12-07 22:54:53",
+     "count": 0.0
+    },
+    {
+     "timestamp": "2026-12-08 10:57:35",
      "count": 0
     }
    ]
@@ -2116,6 +2116,10 @@
     },
     {
      "timestamp": "2026-12-07 22:54:53",
+     "count": 8.0
+    },
+    {
+     "timestamp": "2026-12-08 10:57:35",
      "count": 8
     }
    ]
