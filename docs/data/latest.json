@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-10T03:06:50+00:00",
+ "generated_utc": "2026-12-10T18:17:05+00:00",
  "start_date": "2026-07-07",
- "snapshots": 65,
+ "snapshots": 66,
  "rules": {
   "price_alert_pct": 2.0,
   "news_spike": 5
@@ -10,7 +10,7 @@
   {
    "ticker": "WDS",
    "name": "Woodside Energy",
-   "price": 22.44,
+   "price": 21.91,
    "avg": 22.12,
    "history": [
     {
@@ -452,16 +452,20 @@
     {
      "date": "2026-12-09",
      "close": 22.44
+    },
+    {
+     "date": "2026-12-10",
+     "close": 21.91
     }
    ],
-   "pct_vs_avg": 1.45,
-   "pct_vs_last": 0.0
+   "pct_vs_avg": -0.95,
+   "pct_vs_last": -2.36
   },
   {
    "ticker": "SHEL",
    "name": "Shell",
-   "price": 99.71,
-   "avg": 94.16,
+   "price": 98.2,
+   "avg": 94.19,
    "history": [
     {
      "date": "2026-07-07",
@@ -902,17 +906,21 @@
     {
      "date": "2026-12-09",
      "close": 99.71
+    },
+    {
+     "date": "2026-12-10",
+     "close": 98.2
     }
    ],
-   "pct_vs_avg": 5.89,
-   "pct_vs_last": 0.19
+   "pct_vs_avg": 4.26,
+   "pct_vs_last": -1.51
   }
  ],
  "topics": [
   {
    "topic": "LNG production offshore",
-   "count": 77,
-   "delta": 0,
+   "count": null,
+   "delta": null,
    "trend": [
     {
      "timestamp": "2026-11-05 01:28:39",
@@ -1152,7 +1160,7 @@
     },
     {
      "timestamp": "2026-12-10 03:06:50",
-     "count": 77
+     "count": 77.0
     }
    ]
   },
@@ -1161,10 +1169,6 @@
    "count": 100,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-05 01:28:39",
-     "count": 35.0
-    },
     {
      "timestamp": "2026-11-05 10:58:56",
      "count": 32.0
@@ -1399,6 +1403,10 @@
     },
     {
      "timestamp": "2026-12-10 03:06:50",
+     "count": 100.0
+    },
+    {
+     "timestamp": "2026-12-10 18:17:05",
      "count": 100
     }
    ]
@@ -1408,10 +1416,6 @@
    "count": 68,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-05 01:28:39",
-     "count": 27.0
-    },
     {
      "timestamp": "2026-11-05 10:58:56",
      "count": 30.0
@@ -1646,6 +1650,10 @@
     },
     {
      "timestamp": "2026-12-10 03:06:50",
+     "count": 68.0
+    },
+    {
+     "timestamp": "2026-12-10 18:17:05",
      "count": 68
     }
    ]
@@ -1655,10 +1663,6 @@
    "count": 0,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-05 01:28:39",
-     "count": 0.0
-    },
     {
      "timestamp": "2026-11-05 10:58:56",
      "count": 0.0
@@ -1893,19 +1897,19 @@
     },
     {
      "timestamp": "2026-12-10 03:06:50",
+     "count": 0.0
+    },
+    {
+     "timestamp": "2026-12-10 18:17:05",
      "count": 0
     }
    ]
   },
   {
    "topic": "wael sawan australia",
-   "count": 8,
-   "delta": 0,
+   "count": 7,
+   "delta": -1,
    "trend": [
-    {
-     "timestamp": "2026-11-04 10:58:22",
-     "count": 7.0
-    },
     {
      "timestamp": "2026-11-04 19:47:13",
      "count": 7.0
@@ -2140,12 +2144,21 @@
     },
     {
      "timestamp": "2026-12-10 03:06:50",
-     "count": 8
+     "count": 8.0
+    },
+    {
+     "timestamp": "2026-12-10 18:17:05",
+     "count": 7
     }
    ]
   }
  ],
  "alerts": [
+  {
+   "timestamp": "2026-12-10 18:17:05",
+   "kind": "price",
+   "text": "WDS moved -2.36% since the last check (now $21.91)"
+  },
   {
    "timestamp": "2026-12-04 20:53:45",
    "kind": "news",
@@ -2240,11 +2253,6 @@
    "timestamp": "2026-11-21 02:18:31",
    "kind": "news",
    "text": "News spike: 'LNG production offshore' grew by 41 articles (32 \u2192 73)"
-  },
-  {
-   "timestamp": "2026-11-20 20:24:25",
-   "kind": "news",
-   "text": "News spike: 'gas accident 2026' grew by 67 articles (33 \u2192 100)"
   }
  ]
 }
