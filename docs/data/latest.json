@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-12T05:53:49+00:00",
+ "generated_utc": "2026-12-14T14:11:31+00:00",
  "start_date": "2026-07-07",
- "snapshots": 68,
+ "snapshots": 69,
  "rules": {
   "price_alert_pct": 2.0,
   "news_spike": 5
@@ -463,7 +463,7 @@
     }
    ],
    "pct_vs_avg": -5.79,
-   "pct_vs_last": -4.76
+   "pct_vs_last": 0.0
   },
   {
    "ticker": "SHEL",
@@ -921,7 +921,7 @@
     }
    ],
    "pct_vs_avg": -1.73,
-   "pct_vs_last": -5.44
+   "pct_vs_last": 0.0
   }
  ],
  "topics": [
@@ -930,10 +930,6 @@
    "count": 77,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-05 19:58:58",
-     "count": 34.0
-    },
     {
      "timestamp": "2026-11-06 01:34:50",
      "count": 34.0
@@ -1168,6 +1164,10 @@
     },
     {
      "timestamp": "2026-12-12 05:53:49",
+     "count": 77.0
+    },
+    {
+     "timestamp": "2026-12-14 14:11:31",
      "count": 77
     }
    ]
@@ -1177,10 +1177,6 @@
    "count": 100,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-06 01:34:50",
-     "count": 33.0
-    },
     {
      "timestamp": "2026-11-06 10:56:09",
      "count": 33.0
@@ -1415,14 +1411,18 @@
     },
     {
      "timestamp": "2026-12-12 05:53:49",
+     "count": 100.0
+    },
+    {
+     "timestamp": "2026-12-14 14:11:31",
      "count": 100
     }
    ]
   },
   {
    "topic": "communities strike oil",
-   "count": 69,
-   "delta": 12,
+   "count": null,
+   "delta": null,
    "trend": [
     {
      "timestamp": "2026-11-06 01:34:50",
@@ -1662,7 +1662,7 @@
     },
     {
      "timestamp": "2026-12-12 05:53:49",
-     "count": 69
+     "count": 69.0
     }
    ]
   },
@@ -1671,10 +1671,6 @@
    "count": 0,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-06 01:34:50",
-     "count": 0.0
-    },
     {
      "timestamp": "2026-11-06 10:56:09",
      "count": 0.0
@@ -1909,6 +1905,10 @@
     },
     {
      "timestamp": "2026-12-12 05:53:49",
+     "count": 0.0
+    },
+    {
+     "timestamp": "2026-12-14 14:11:31",
      "count": 0
     }
    ]
@@ -1918,10 +1918,6 @@
    "count": 7,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-05 10:58:56",
-     "count": 7.0
-    },
     {
      "timestamp": "2026-11-05 19:58:58",
      "count": 7.0
@@ -2156,6 +2152,10 @@
     },
     {
      "timestamp": "2026-12-12 05:53:49",
+     "count": 7.0
+    },
+    {
+     "timestamp": "2026-12-14 14:11:31",
      "count": 7
     }
    ]
