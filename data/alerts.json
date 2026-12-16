@@ -1,5 +1,15 @@
 [
  {
+  "timestamp": "2026-12-16 17:16:39",
+  "kind": "price",
+  "text": "WDS moved -2.64% since the last check (now $19.9)"
+ },
+ {
+  "timestamp": "2026-12-16 17:16:39",
+  "kind": "price",
+  "text": "SHEL moved -3.02% since the last check (now $89.49)"
+ },
+ {
   "timestamp": "2026-12-12 05:53:49",
   "kind": "price",
   "text": "WDS moved -4.76% since the last check (now $20.83)"
