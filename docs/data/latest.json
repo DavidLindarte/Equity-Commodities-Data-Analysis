@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-17T00:07:31+00:00",
+ "generated_utc": "2026-12-17T05:55:09+00:00",
  "start_date": "2026-07-07",
- "snapshots": 73,
+ "snapshots": 74,
  "rules": {
   "price_alert_pct": 2.0,
   "news_spike": 5
@@ -475,7 +475,7 @@
     }
    ],
    "pct_vs_avg": -9.52,
-   "pct_vs_last": 0.3
+   "pct_vs_last": 0.0
   },
   {
    "ticker": "SHEL",
@@ -945,19 +945,15 @@
     }
    ],
    "pct_vs_avg": -4.99,
-   "pct_vs_last": -0.11
+   "pct_vs_last": 0.0
   }
  ],
  "topics": [
   {
    "topic": "LNG production offshore",
    "count": 77,
-   "delta": -1,
+   "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-07 00:57:19",
-     "count": 35.0
-    },
     {
      "timestamp": "2026-11-09 06:36:02",
      "count": 34.0
@@ -1192,6 +1188,10 @@
     },
     {
      "timestamp": "2026-12-17 00:07:31",
+     "count": 77.0
+    },
+    {
+     "timestamp": "2026-12-17 05:55:09",
      "count": 77
     }
    ]
@@ -1201,10 +1201,6 @@
    "count": 100,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-09 19:51:45",
-     "count": 32.0
-    },
     {
      "timestamp": "2026-11-10 03:35:53",
      "count": 32.0
@@ -1439,19 +1435,19 @@
     },
     {
      "timestamp": "2026-12-17 00:07:31",
+     "count": 100.0
+    },
+    {
+     "timestamp": "2026-12-17 05:55:09",
      "count": 100
     }
    ]
   },
   {
    "topic": "communities strike oil",
-   "count": 71,
-   "delta": -3,
+   "count": 72,
+   "delta": 1,
    "trend": [
-    {
-     "timestamp": "2026-11-09 06:36:02",
-     "count": 31.0
-    },
     {
      "timestamp": "2026-11-09 19:51:45",
      "count": 33.0
@@ -1686,7 +1682,11 @@
     },
     {
      "timestamp": "2026-12-17 00:07:31",
-     "count": 71
+     "count": 71.0
+    },
+    {
+     "timestamp": "2026-12-17 05:55:09",
+     "count": 72
     }
    ]
   },
@@ -1695,10 +1695,6 @@
    "count": 0,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-09 19:51:45",
-     "count": 0.0
-    },
     {
      "timestamp": "2026-11-10 03:35:53",
      "count": 0.0
@@ -1933,19 +1929,19 @@
     },
     {
      "timestamp": "2026-12-17 00:07:31",
+     "count": 0.0
+    },
+    {
+     "timestamp": "2026-12-17 05:55:09",
      "count": 0
     }
    ]
   },
   {
    "topic": "wael sawan australia",
-   "count": 8,
-   "delta": 0,
+   "count": 9,
+   "delta": 1,
    "trend": [
-    {
-     "timestamp": "2026-11-06 19:26:34",
-     "count": 8.0
-    },
     {
      "timestamp": "2026-11-07 00:57:19",
      "count": 8.0
@@ -2180,7 +2176,11 @@
     },
     {
      "timestamp": "2026-12-17 00:07:31",
-     "count": 8
+     "count": 8.0
+    },
+    {
+     "timestamp": "2026-12-17 05:55:09",
+     "count": 9
     }
    ]
   }
