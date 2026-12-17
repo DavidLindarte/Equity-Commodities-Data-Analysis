@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-17T13:09:52+00:00",
+ "generated_utc": "2026-12-17T19:45:32+00:00",
  "start_date": "2026-07-07",
- "snapshots": 75,
+ "snapshots": 76,
  "rules": {
   "price_alert_pct": 2.0,
   "news_spike": 5
@@ -10,8 +10,8 @@
   {
    "ticker": "WDS",
    "name": "Woodside Energy",
-   "price": 19.96,
-   "avg": 22.06,
+   "price": 20.56,
+   "avg": 22.04,
    "history": [
     {
      "date": "2026-07-07",
@@ -472,16 +472,20 @@
     {
      "date": "2026-12-16",
      "close": 19.96
+    },
+    {
+     "date": "2026-12-17",
+     "close": 20.56
     }
    ],
-   "pct_vs_avg": -9.52,
-   "pct_vs_last": 0.0
+   "pct_vs_avg": -6.72,
+   "pct_vs_last": 3.01
   },
   {
    "ticker": "SHEL",
    "name": "Shell",
-   "price": 89.39,
-   "avg": 94.08,
+   "price": 92.41,
+   "avg": 94.07,
    "history": [
     {
      "date": "2026-07-07",
@@ -942,10 +946,14 @@
     {
      "date": "2026-12-16",
      "close": 89.39
+    },
+    {
+     "date": "2026-12-17",
+     "close": 92.41
     }
    ],
-   "pct_vs_avg": -4.99,
-   "pct_vs_last": 0.0
+   "pct_vs_avg": -1.76,
+   "pct_vs_last": 3.38
   }
  ],
  "topics": [
@@ -954,10 +962,6 @@
    "count": 77,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-09 19:51:45",
-     "count": 35.0
-    },
     {
      "timestamp": "2026-11-10 03:35:53",
      "count": 35.0
@@ -1192,6 +1196,10 @@
     },
     {
      "timestamp": "2026-12-17 13:09:52",
+     "count": 77.0
+    },
+    {
+     "timestamp": "2026-12-17 19:45:32",
      "count": 77
     }
    ]
@@ -1201,10 +1209,6 @@
    "count": 100,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-10 14:55:37",
-     "count": 32.0
-    },
     {
      "timestamp": "2026-11-10 21:19:33",
      "count": 32.0
@@ -1439,19 +1443,19 @@
     },
     {
      "timestamp": "2026-12-17 13:09:52",
+     "count": 100.0
+    },
+    {
+     "timestamp": "2026-12-17 19:45:32",
      "count": 100
     }
    ]
   },
   {
    "topic": "communities strike oil",
-   "count": 75,
-   "delta": 3,
+   "count": 72,
+   "delta": -3,
    "trend": [
-    {
-     "timestamp": "2026-11-10 03:35:53",
-     "count": 33.0
-    },
     {
      "timestamp": "2026-11-10 14:55:37",
      "count": 32.0
@@ -1686,7 +1690,11 @@
     },
     {
      "timestamp": "2026-12-17 13:09:52",
-     "count": 75
+     "count": 75.0
+    },
+    {
+     "timestamp": "2026-12-17 19:45:32",
+     "count": 72
     }
    ]
   },
@@ -1695,10 +1703,6 @@
    "count": 0,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-10 14:55:37",
-     "count": 0.0
-    },
     {
      "timestamp": "2026-11-10 21:19:33",
      "count": 0.0
@@ -1933,6 +1937,10 @@
     },
     {
      "timestamp": "2026-12-17 13:09:52",
+     "count": 0.0
+    },
+    {
+     "timestamp": "2026-12-17 19:45:32",
      "count": 0
     }
    ]
@@ -1940,12 +1948,8 @@
   {
    "topic": "wael sawan australia",
    "count": 8,
-   "delta": -1,
+   "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-09 06:36:02",
-     "count": 7.0
-    },
     {
      "timestamp": "2026-11-09 19:51:45",
      "count": 7.0
@@ -2180,12 +2184,26 @@
     },
     {
      "timestamp": "2026-12-17 13:09:52",
+     "count": 8.0
+    },
+    {
+     "timestamp": "2026-12-17 19:45:32",
      "count": 8
     }
    ]
   }
  ],
  "alerts": [
+  {
+   "timestamp": "2026-12-17 19:45:32",
+   "kind": "price",
+   "text": "WDS moved +3.01% since the last check (now $20.56)"
+  },
+  {
+   "timestamp": "2026-12-17 19:45:32",
+   "kind": "price",
+   "text": "SHEL moved +3.38% since the last check (now $92.41)"
+  },
   {
    "timestamp": "2026-12-16 17:16:39",
    "kind": "price",
@@ -2275,16 +2293,6 @@
    "timestamp": "2026-11-27 23:28:49",
    "kind": "news",
    "text": "News spike: 'LNG production offshore' grew by 42 articles (34 \u2192 76)"
-  },
-  {
-   "timestamp": "2026-11-25 19:19:06",
-   "kind": "price",
-   "text": "WDS moved +2.13% since the last check (now $20.17)"
-  },
-  {
-   "timestamp": "2026-11-25 19:19:06",
-   "kind": "news",
-   "text": "News spike: 'LNG production offshore' grew by 45 articles (33 \u2192 78)"
   }
  ]
 }
