@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-18T17:44:05+00:00",
+ "generated_utc": "2026-12-18T22:01:16+00:00",
  "start_date": "2026-07-07",
- "snapshots": 79,
+ "snapshots": 80,
  "rules": {
   "price_alert_pct": 2.0,
   "news_spike": 5
@@ -10,7 +10,7 @@
   {
    "ticker": "WDS",
    "name": "Woodside Energy",
-   "price": 20.56,
+   "price": 20.54,
    "avg": 22.03,
    "history": [
     {
@@ -479,16 +479,16 @@
     },
     {
      "date": "2026-12-18",
-     "close": 20.56
+     "close": 20.54
     }
    ],
-   "pct_vs_avg": -6.67,
-   "pct_vs_last": 0.19
+   "pct_vs_avg": -6.76,
+   "pct_vs_last": -0.1
   },
   {
    "ticker": "SHEL",
    "name": "Shell",
-   "price": 93.69,
+   "price": 93.62,
    "avg": 94.06,
    "history": [
     {
@@ -957,11 +957,11 @@
     },
     {
      "date": "2026-12-18",
-     "close": 93.69
+     "close": 93.62
     }
    ],
-   "pct_vs_avg": -0.39,
-   "pct_vs_last": 1.45
+   "pct_vs_avg": -0.47,
+   "pct_vs_last": -0.07
   }
  ],
  "topics": [
@@ -970,10 +970,6 @@
    "count": 78,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-11 06:27:14",
-     "count": 35.0
-    },
     {
      "timestamp": "2026-11-11 17:10:16",
      "count": 35.0
@@ -1208,14 +1204,18 @@
     },
     {
      "timestamp": "2026-12-18 17:44:05",
+     "count": 78.0
+    },
+    {
+     "timestamp": "2026-12-18 22:01:16",
      "count": 78
     }
    ]
   },
   {
    "topic": "gas accident 2026",
-   "count": 100,
-   "delta": 0,
+   "count": null,
+   "delta": null,
    "trend": [
     {
      "timestamp": "2026-11-12 00:46:10",
@@ -1455,14 +1455,14 @@
     },
     {
      "timestamp": "2026-12-18 17:44:05",
-     "count": 100
+     "count": 100.0
     }
    ]
   },
   {
    "topic": "communities strike oil",
-   "count": 71,
-   "delta": 1,
+   "count": null,
+   "delta": null,
    "trend": [
     {
      "timestamp": "2026-11-11 17:10:16",
@@ -1702,7 +1702,7 @@
     },
     {
      "timestamp": "2026-12-18 17:44:05",
-     "count": 71
+     "count": 71.0
     }
    ]
   },
@@ -1711,10 +1711,6 @@
    "count": 0,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-12 00:46:10",
-     "count": 0.0
-    },
     {
      "timestamp": "2026-11-12 11:16:52",
      "count": 0.0
@@ -1949,6 +1945,10 @@
     },
     {
      "timestamp": "2026-12-18 17:44:05",
+     "count": 0.0
+    },
+    {
+     "timestamp": "2026-12-18 22:01:16",
      "count": 0
     }
    ]
@@ -1956,12 +1956,8 @@
   {
    "topic": "wael sawan australia",
    "count": 9,
-   "delta": 1,
+   "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-10 21:19:33",
-     "count": 6.0
-    },
     {
      "timestamp": "2026-11-11 06:27:14",
      "count": 6.0
@@ -2196,6 +2192,10 @@
     },
     {
      "timestamp": "2026-12-18 17:44:05",
+     "count": 9.0
+    },
+    {
+     "timestamp": "2026-12-18 22:01:16",
      "count": 9
     }
    ]
