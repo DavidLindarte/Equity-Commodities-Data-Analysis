@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-21T15:28:30+00:00",
+ "generated_utc": "2026-12-22T00:39:03+00:00",
  "start_date": "2026-07-07",
- "snapshots": 82,
+ "snapshots": 83,
  "rules": {
   "price_alert_pct": 2.0,
   "news_spike": 5
@@ -10,7 +10,7 @@
   {
    "ticker": "WDS",
    "name": "Woodside Energy",
-   "price": 21.01,
+   "price": 20.98,
    "avg": 22.02,
    "history": [
     {
@@ -483,16 +483,16 @@
     },
     {
      "date": "2026-12-21",
-     "close": 21.01
+     "close": 20.98
     }
    ],
-   "pct_vs_avg": -4.59,
-   "pct_vs_last": 2.29
+   "pct_vs_avg": -4.72,
+   "pct_vs_last": -0.14
   },
   {
    "ticker": "SHEL",
    "name": "Shell",
-   "price": 95.26,
+   "price": 95.28,
    "avg": 94.07,
    "history": [
     {
@@ -965,23 +965,19 @@
     },
     {
      "date": "2026-12-21",
-     "close": 95.26
+     "close": 95.28
     }
    ],
-   "pct_vs_avg": 1.27,
-   "pct_vs_last": 1.75
+   "pct_vs_avg": 1.29,
+   "pct_vs_last": 0.02
   }
  ],
  "topics": [
   {
    "topic": "LNG production offshore",
-   "count": null,
-   "delta": null,
+   "count": 79,
+   "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-12 00:46:10",
-     "count": 35.0
-    },
     {
      "timestamp": "2026-11-12 11:16:52",
      "count": 35.0
@@ -1217,18 +1213,18 @@
     {
      "timestamp": "2026-12-21 05:44:08",
      "count": 79.0
+    },
+    {
+     "timestamp": "2026-12-22 00:39:03",
+     "count": 79
     }
    ]
   },
   {
    "topic": "gas accident 2026",
-   "count": null,
-   "delta": null,
+   "count": 100,
+   "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-12 11:16:52",
-     "count": 33.0
-    },
     {
      "timestamp": "2026-11-12 19:56:33",
      "count": 32.0
@@ -1464,18 +1460,18 @@
     {
      "timestamp": "2026-12-21 05:44:08",
      "count": 100.0
+    },
+    {
+     "timestamp": "2026-12-22 00:39:03",
+     "count": 100
     }
    ]
   },
   {
    "topic": "communities strike oil",
-   "count": null,
-   "delta": null,
+   "count": 71,
+   "delta": -3,
    "trend": [
-    {
-     "timestamp": "2026-11-12 00:46:10",
-     "count": 29.0
-    },
     {
      "timestamp": "2026-11-12 11:16:52",
      "count": 29.0
@@ -1711,18 +1707,18 @@
     {
      "timestamp": "2026-12-21 05:44:08",
      "count": 74.0
+    },
+    {
+     "timestamp": "2026-12-22 00:39:03",
+     "count": 71
     }
    ]
   },
   {
    "topic": "lis westcott",
-   "count": null,
-   "delta": null,
+   "count": 0,
+   "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-12 19:56:33",
-     "count": 0.0
-    },
     {
      "timestamp": "2026-11-13 01:50:59",
      "count": 0.0
@@ -1958,18 +1954,18 @@
     {
      "timestamp": "2026-12-21 05:44:08",
      "count": 0.0
+    },
+    {
+     "timestamp": "2026-12-22 00:39:03",
+     "count": 0
     }
    ]
   },
   {
    "topic": "wael sawan australia",
-   "count": null,
-   "delta": null,
+   "count": 9,
+   "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-11 17:10:16",
-     "count": 5.0
-    },
     {
      "timestamp": "2026-11-12 00:46:10",
      "count": 5.0
@@ -2205,6 +2201,10 @@
     {
      "timestamp": "2026-12-21 05:44:08",
      "count": 9.0
+    },
+    {
+     "timestamp": "2026-12-22 00:39:03",
+     "count": 9
     }
    ]
   }
