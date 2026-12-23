@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-23T10:06:30+00:00",
+ "generated_utc": "2026-12-23T19:01:16+00:00",
  "start_date": "2026-07-07",
- "snapshots": 87,
+ "snapshots": 88,
  "rules": {
   "price_alert_pct": 2.0,
   "news_spike": 5
@@ -10,7 +10,7 @@
   {
    "ticker": "WDS",
    "name": "Woodside Energy",
-   "price": 20.98,
+   "price": 21.5,
    "avg": 22.02,
    "history": [
     {
@@ -484,16 +484,20 @@
     {
      "date": "2026-12-21",
      "close": 20.98
+    },
+    {
+     "date": "2026-12-23",
+     "close": 21.5
     }
    ],
-   "pct_vs_avg": -4.72,
-   "pct_vs_last": 0.0
+   "pct_vs_avg": -2.36,
+   "pct_vs_last": 2.48
   },
   {
    "ticker": "SHEL",
    "name": "Shell",
-   "price": 97.51,
-   "avg": 94.1,
+   "price": 97.54,
+   "avg": 94.13,
    "history": [
     {
      "date": "2026-07-07",
@@ -970,17 +974,21 @@
     {
      "date": "2026-12-22",
      "close": 97.51
+    },
+    {
+     "date": "2026-12-23",
+     "close": 97.54
     }
    ],
    "pct_vs_avg": 3.62,
-   "pct_vs_last": 2.34
+   "pct_vs_last": 0.03
   }
  ],
  "topics": [
   {
    "topic": "LNG production offshore",
-   "count": 76,
-   "delta": -1,
+   "count": null,
+   "delta": null,
    "trend": [
     {
      "timestamp": "2026-11-13 19:44:34",
@@ -1220,14 +1228,14 @@
     },
     {
      "timestamp": "2026-12-23 10:06:30",
-     "count": 76
+     "count": 76.0
     }
    ]
   },
   {
    "topic": "gas accident 2026",
-   "count": 100,
-   "delta": 0,
+   "count": null,
+   "delta": null,
    "trend": [
     {
      "timestamp": "2026-11-14 01:27:42",
@@ -1467,19 +1475,15 @@
     },
     {
      "timestamp": "2026-12-23 10:06:30",
-     "count": 100
+     "count": 100.0
     }
    ]
   },
   {
    "topic": "communities strike oil",
-   "count": 75,
-   "delta": 0,
+   "count": 74,
+   "delta": -1,
    "trend": [
-    {
-     "timestamp": "2026-11-13 19:44:34",
-     "count": 29.0
-    },
     {
      "timestamp": "2026-11-14 01:27:42",
      "count": 27.0
@@ -1714,14 +1718,18 @@
     },
     {
      "timestamp": "2026-12-23 10:06:30",
-     "count": 75
+     "count": 75.0
+    },
+    {
+     "timestamp": "2026-12-23 19:01:16",
+     "count": 74
     }
    ]
   },
   {
    "topic": "lis westcott",
-   "count": 0,
-   "delta": 0,
+   "count": null,
+   "delta": null,
    "trend": [
     {
      "timestamp": "2026-11-16 06:33:25",
@@ -1961,7 +1969,7 @@
     },
     {
      "timestamp": "2026-12-23 10:06:30",
-     "count": 0
+     "count": 0.0
     }
    ]
   },
@@ -1970,10 +1978,6 @@
    "count": 9,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-13 11:02:18",
-     "count": 5.0
-    },
     {
      "timestamp": "2026-11-13 19:44:34",
      "count": 5.0
@@ -2208,12 +2212,21 @@
     },
     {
      "timestamp": "2026-12-23 10:06:30",
+     "count": 9.0
+    },
+    {
+     "timestamp": "2026-12-23 19:01:16",
      "count": 9
     }
    ]
   }
  ],
  "alerts": [
+  {
+   "timestamp": "2026-12-23 19:01:16",
+   "kind": "price",
+   "text": "WDS moved +2.48% since the last check (now $21.5)"
+  },
   {
    "timestamp": "2026-12-23 10:06:30",
    "kind": "price",
@@ -2308,11 +2321,6 @@
    "timestamp": "2026-12-02 15:08:32",
    "kind": "news",
    "text": "News spike: 'gas accident 2026' grew by 69 articles (31 \u2192 100)"
-  },
-  {
-   "timestamp": "2026-12-01 16:08:47",
-   "kind": "price",
-   "text": "WDS moved +6.04% since the last check (now $22.12)"
   }
  ]
 }
