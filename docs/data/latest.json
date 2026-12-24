@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-23T19:01:16+00:00",
+ "generated_utc": "2026-12-24T01:29:48+00:00",
  "start_date": "2026-07-07",
- "snapshots": 88,
+ "snapshots": 89,
  "rules": {
   "price_alert_pct": 2.0,
   "news_spike": 5
@@ -10,7 +10,7 @@
   {
    "ticker": "WDS",
    "name": "Woodside Energy",
-   "price": 21.5,
+   "price": 21.42,
    "avg": 22.02,
    "history": [
     {
@@ -486,18 +486,18 @@
      "close": 20.98
     },
     {
-     "date": "2026-12-23",
-     "close": 21.5
+     "date": "2026-12-22",
+     "close": 21.42
     }
    ],
-   "pct_vs_avg": -2.36,
-   "pct_vs_last": 2.48
+   "pct_vs_avg": -2.72,
+   "pct_vs_last": -0.37
   },
   {
    "ticker": "SHEL",
    "name": "Shell",
-   "price": 97.54,
-   "avg": 94.13,
+   "price": 97.51,
+   "avg": 94.1,
    "history": [
     {
      "date": "2026-07-07",
@@ -974,26 +974,18 @@
     {
      "date": "2026-12-22",
      "close": 97.51
-    },
-    {
-     "date": "2026-12-23",
-     "close": 97.54
     }
    ],
    "pct_vs_avg": 3.62,
-   "pct_vs_last": 0.03
+   "pct_vs_last": -0.03
   }
  ],
  "topics": [
   {
    "topic": "LNG production offshore",
-   "count": null,
-   "delta": null,
+   "count": 76,
+   "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-13 19:44:34",
-     "count": 35.0
-    },
     {
      "timestamp": "2026-11-14 01:27:42",
      "count": 43.0
@@ -1229,18 +1221,18 @@
     {
      "timestamp": "2026-12-23 10:06:30",
      "count": 76.0
+    },
+    {
+     "timestamp": "2026-12-24 01:29:48",
+     "count": 76
     }
    ]
   },
   {
    "topic": "gas accident 2026",
-   "count": null,
-   "delta": null,
+   "count": 100,
+   "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-14 01:27:42",
-     "count": 33.0
-    },
     {
      "timestamp": "2026-11-16 06:33:25",
      "count": 34.0
@@ -1476,18 +1468,18 @@
     {
      "timestamp": "2026-12-23 10:06:30",
      "count": 100.0
+    },
+    {
+     "timestamp": "2026-12-24 01:29:48",
+     "count": 100
     }
    ]
   },
   {
    "topic": "communities strike oil",
    "count": 74,
-   "delta": -1,
+   "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-14 01:27:42",
-     "count": 27.0
-    },
     {
      "timestamp": "2026-11-16 06:33:25",
      "count": 27.0
@@ -1722,19 +1714,19 @@
     },
     {
      "timestamp": "2026-12-23 19:01:16",
+     "count": 74.0
+    },
+    {
+     "timestamp": "2026-12-24 01:29:48",
      "count": 74
     }
    ]
   },
   {
    "topic": "lis westcott",
-   "count": null,
-   "delta": null,
+   "count": 0,
+   "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-16 06:33:25",
-     "count": 0.0
-    },
     {
      "timestamp": "2026-11-16 19:38:06",
      "count": 0.0
@@ -1970,6 +1962,10 @@
     {
      "timestamp": "2026-12-23 10:06:30",
      "count": 0.0
+    },
+    {
+     "timestamp": "2026-12-24 01:29:48",
+     "count": 0
     }
    ]
   },
@@ -1978,10 +1974,6 @@
    "count": 9,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-13 19:44:34",
-     "count": 5.0
-    },
     {
      "timestamp": "2026-11-14 01:27:42",
      "count": 5.0
@@ -2216,6 +2208,10 @@
     },
     {
      "timestamp": "2026-12-23 19:01:16",
+     "count": 9.0
+    },
+    {
+     "timestamp": "2026-12-24 01:29:48",
      "count": 9
     }
    ]
