@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-29T15:03:31+00:00",
+ "generated_utc": "2026-12-29T21:50:50+00:00",
  "start_date": "2026-07-07",
- "snapshots": 99,
+ "snapshots": 100,
  "rules": {
   "price_alert_pct": 2.0,
   "news_spike": 5
@@ -10,7 +10,7 @@
   {
    "ticker": "WDS",
    "name": "Woodside Energy",
-   "price": 21.8,
+   "price": 21.72,
    "avg": 22.0,
    "history": [
     {
@@ -503,16 +503,16 @@
     },
     {
      "date": "2026-12-29",
-     "close": 21.8
+     "close": 21.72
     }
    ],
-   "pct_vs_avg": -0.91,
-   "pct_vs_last": 1.77
+   "pct_vs_avg": -1.27,
+   "pct_vs_last": -0.37
   },
   {
    "ticker": "SHEL",
    "name": "Shell",
-   "price": 99.73,
+   "price": 99.25,
    "avg": 94.24,
    "history": [
     {
@@ -1005,23 +1005,19 @@
     },
     {
      "date": "2026-12-29",
-     "close": 99.73
+     "close": 99.25
     }
    ],
-   "pct_vs_avg": 5.83,
-   "pct_vs_last": 1.23
+   "pct_vs_avg": 5.32,
+   "pct_vs_last": -0.48
   }
  ],
  "topics": [
   {
    "topic": "LNG production offshore",
-   "count": 76,
-   "delta": -2,
+   "count": 75,
+   "delta": -1,
    "trend": [
-    {
-     "timestamp": "2026-11-19 20:40:05",
-     "count": 75.0
-    },
     {
      "timestamp": "2026-11-20 02:21:07",
      "count": 34.0
@@ -1256,7 +1252,11 @@
     },
     {
      "timestamp": "2026-12-29 15:03:31",
-     "count": 76
+     "count": 76.0
+    },
+    {
+     "timestamp": "2026-12-29 21:50:50",
+     "count": 75
     }
    ]
   },
@@ -1265,10 +1265,6 @@
    "count": 100,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-20 02:21:07",
-     "count": 34.0
-    },
     {
      "timestamp": "2026-11-20 11:43:24",
      "count": 33.0
@@ -1503,19 +1499,19 @@
     },
     {
      "timestamp": "2026-12-29 15:03:31",
+     "count": 100.0
+    },
+    {
+     "timestamp": "2026-12-29 21:50:50",
      "count": 100
     }
    ]
   },
   {
    "topic": "communities strike oil",
-   "count": 72,
-   "delta": 2,
+   "count": 70,
+   "delta": -2,
    "trend": [
-    {
-     "timestamp": "2026-11-19 20:40:05",
-     "count": 27.0
-    },
     {
      "timestamp": "2026-11-20 02:21:07",
      "count": 26.0
@@ -1750,7 +1746,11 @@
     },
     {
      "timestamp": "2026-12-29 15:03:31",
-     "count": 72
+     "count": 72.0
+    },
+    {
+     "timestamp": "2026-12-29 21:50:50",
+     "count": 70
     }
    ]
   },
@@ -1759,10 +1759,6 @@
    "count": 0,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-20 02:21:07",
-     "count": 0.0
-    },
     {
      "timestamp": "2026-11-20 11:43:24",
      "count": 0.0
@@ -1997,6 +1993,10 @@
     },
     {
      "timestamp": "2026-12-29 15:03:31",
+     "count": 0.0
+    },
+    {
+     "timestamp": "2026-12-29 21:50:50",
      "count": 0
     }
    ]
@@ -2006,10 +2006,6 @@
    "count": 8,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-20 02:21:07",
-     "count": 8.0
-    },
     {
      "timestamp": "2026-11-20 11:43:24",
      "count": 8.0
@@ -2244,6 +2240,10 @@
     },
     {
      "timestamp": "2026-12-29 15:03:31",
+     "count": 8.0
+    },
+    {
+     "timestamp": "2026-12-29 21:50:50",
      "count": 8
     }
    ]
