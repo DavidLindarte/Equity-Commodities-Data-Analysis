@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-29T21:50:50+00:00",
+ "generated_utc": "2026-12-30T06:33:49+00:00",
  "start_date": "2026-07-07",
- "snapshots": 100,
+ "snapshots": 101,
  "rules": {
   "price_alert_pct": 2.0,
   "news_spike": 5
@@ -507,7 +507,7 @@
     }
    ],
    "pct_vs_avg": -1.27,
-   "pct_vs_last": -0.37
+   "pct_vs_last": 0.0
   },
   {
    "ticker": "SHEL",
@@ -1009,19 +1009,15 @@
     }
    ],
    "pct_vs_avg": 5.32,
-   "pct_vs_last": -0.48
+   "pct_vs_last": 0.0
   }
  ],
  "topics": [
   {
    "topic": "LNG production offshore",
-   "count": 75,
+   "count": 74,
    "delta": -1,
    "trend": [
-    {
-     "timestamp": "2026-11-20 02:21:07",
-     "count": 34.0
-    },
     {
      "timestamp": "2026-11-20 11:43:24",
      "count": 35.0
@@ -1256,7 +1252,11 @@
     },
     {
      "timestamp": "2026-12-29 21:50:50",
-     "count": 75
+     "count": 75.0
+    },
+    {
+     "timestamp": "2026-12-30 06:33:49",
+     "count": 74
     }
    ]
   },
@@ -1265,10 +1265,6 @@
    "count": 100,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-20 11:43:24",
-     "count": 33.0
-    },
     {
      "timestamp": "2026-11-20 20:24:25",
      "count": 100.0
@@ -1503,19 +1499,19 @@
     },
     {
      "timestamp": "2026-12-29 21:50:50",
+     "count": 100.0
+    },
+    {
+     "timestamp": "2026-12-30 06:33:49",
      "count": 100
     }
    ]
   },
   {
    "topic": "communities strike oil",
-   "count": 70,
-   "delta": -2,
+   "count": 71,
+   "delta": 1,
    "trend": [
-    {
-     "timestamp": "2026-11-20 02:21:07",
-     "count": 26.0
-    },
     {
      "timestamp": "2026-11-20 11:43:24",
      "count": 28.0
@@ -1750,7 +1746,11 @@
     },
     {
      "timestamp": "2026-12-29 21:50:50",
-     "count": 70
+     "count": 70.0
+    },
+    {
+     "timestamp": "2026-12-30 06:33:49",
+     "count": 71
     }
    ]
   },
@@ -1759,10 +1759,6 @@
    "count": 0,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-20 11:43:24",
-     "count": 0.0
-    },
     {
      "timestamp": "2026-11-20 20:24:25",
      "count": 0.0
@@ -1997,6 +1993,10 @@
     },
     {
      "timestamp": "2026-12-29 21:50:50",
+     "count": 0.0
+    },
+    {
+     "timestamp": "2026-12-30 06:33:49",
      "count": 0
     }
    ]
@@ -2006,10 +2006,6 @@
    "count": 8,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-20 11:43:24",
-     "count": 8.0
-    },
     {
      "timestamp": "2026-11-20 20:24:25",
      "count": 8.0
@@ -2244,6 +2240,10 @@
     },
     {
      "timestamp": "2026-12-29 21:50:50",
+     "count": 8.0
+    },
+    {
+     "timestamp": "2026-12-30 06:33:49",
      "count": 8
     }
    ]
