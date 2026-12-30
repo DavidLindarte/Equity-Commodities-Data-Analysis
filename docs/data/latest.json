@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-30T18:58:52+00:00",
+ "generated_utc": "2026-12-30T23:39:22+00:00",
  "start_date": "2026-07-07",
- "snapshots": 102,
+ "snapshots": 103,
  "rules": {
   "price_alert_pct": 2.0,
   "news_spike": 5
@@ -10,7 +10,7 @@
   {
    "ticker": "WDS",
    "name": "Woodside Energy",
-   "price": 21.73,
+   "price": 21.71,
    "avg": 22.0,
    "history": [
     {
@@ -507,17 +507,17 @@
     },
     {
      "date": "2026-12-30",
-     "close": 21.73
+     "close": 21.71
     }
    ],
-   "pct_vs_avg": -1.23,
-   "pct_vs_last": 0.05
+   "pct_vs_avg": -1.32,
+   "pct_vs_last": -0.09
   },
   {
    "ticker": "SHEL",
    "name": "Shell",
-   "price": 98.9,
-   "avg": 94.28,
+   "price": 98.8,
+   "avg": 94.27,
    "history": [
     {
      "date": "2026-07-07",
@@ -1013,23 +1013,19 @@
     },
     {
      "date": "2026-12-30",
-     "close": 98.9
+     "close": 98.8
     }
    ],
-   "pct_vs_avg": 4.9,
-   "pct_vs_last": -0.35
+   "pct_vs_avg": 4.81,
+   "pct_vs_last": -0.1
   }
  ],
  "topics": [
   {
    "topic": "LNG production offshore",
    "count": 73,
-   "delta": -1,
+   "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-20 20:24:25",
-     "count": 32.0
-    },
     {
      "timestamp": "2026-11-21 02:18:31",
      "count": 73.0
@@ -1264,6 +1260,10 @@
     },
     {
      "timestamp": "2026-12-30 18:58:52",
+     "count": 73.0
+    },
+    {
+     "timestamp": "2026-12-30 23:39:22",
      "count": 73
     }
    ]
@@ -1273,10 +1273,6 @@
    "count": 100,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-21 02:18:31",
-     "count": 100.0
-    },
     {
      "timestamp": "2026-11-23 07:42:37",
      "count": 33.0
@@ -1511,6 +1507,10 @@
     },
     {
      "timestamp": "2026-12-30 18:58:52",
+     "count": 100.0
+    },
+    {
+     "timestamp": "2026-12-30 23:39:22",
      "count": 100
     }
    ]
@@ -1518,12 +1518,8 @@
   {
    "topic": "communities strike oil",
    "count": 70,
-   "delta": -1,
+   "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-20 20:24:25",
-     "count": 29.0
-    },
     {
      "timestamp": "2026-11-21 02:18:31",
      "count": 29.0
@@ -1758,6 +1754,10 @@
     },
     {
      "timestamp": "2026-12-30 18:58:52",
+     "count": 70.0
+    },
+    {
+     "timestamp": "2026-12-30 23:39:22",
      "count": 70
     }
    ]
@@ -1767,10 +1767,6 @@
    "count": 0,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-21 02:18:31",
-     "count": 0.0
-    },
     {
      "timestamp": "2026-11-23 07:42:37",
      "count": 0.0
@@ -2005,19 +2001,19 @@
     },
     {
      "timestamp": "2026-12-30 18:58:52",
+     "count": 0.0
+    },
+    {
+     "timestamp": "2026-12-30 23:39:22",
      "count": 0
     }
    ]
   },
   {
    "topic": "wael sawan australia",
-   "count": 8,
-   "delta": 0,
+   "count": 7,
+   "delta": -1,
    "trend": [
-    {
-     "timestamp": "2026-11-21 02:18:31",
-     "count": 7.0
-    },
     {
      "timestamp": "2026-11-23 07:42:37",
      "count": 8.0
@@ -2252,7 +2248,11 @@
     },
     {
      "timestamp": "2026-12-30 18:58:52",
-     "count": 8
+     "count": 8.0
+    },
+    {
+     "timestamp": "2026-12-30 23:39:22",
+     "count": 7
     }
    ]
   }
