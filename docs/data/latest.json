@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-31T06:26:22+00:00",
+ "generated_utc": "2026-12-31T17:14:50+00:00",
  "start_date": "2026-07-07",
- "snapshots": 104,
+ "snapshots": 105,
  "rules": {
   "price_alert_pct": 2.0,
   "news_spike": 5
@@ -10,7 +10,7 @@
   {
    "ticker": "WDS",
    "name": "Woodside Energy",
-   "price": 21.71,
+   "price": 21.89,
    "avg": 22.0,
    "history": [
     {
@@ -508,16 +508,20 @@
     {
      "date": "2026-12-30",
      "close": 21.71
+    },
+    {
+     "date": "2026-12-31",
+     "close": 21.89
     }
    ],
-   "pct_vs_avg": -1.32,
-   "pct_vs_last": 0.0
+   "pct_vs_avg": -0.5,
+   "pct_vs_last": 0.83
   },
   {
    "ticker": "SHEL",
    "name": "Shell",
-   "price": 98.8,
-   "avg": 94.27,
+   "price": 98.96,
+   "avg": 94.31,
    "history": [
     {
      "date": "2026-07-07",
@@ -1014,22 +1018,22 @@
     {
      "date": "2026-12-30",
      "close": 98.8
+    },
+    {
+     "date": "2026-12-31",
+     "close": 98.96
     }
    ],
-   "pct_vs_avg": 4.81,
-   "pct_vs_last": 0.0
+   "pct_vs_avg": 4.93,
+   "pct_vs_last": 0.16
   }
  ],
  "topics": [
   {
    "topic": "LNG production offshore",
-   "count": 73,
-   "delta": 0,
+   "count": 76,
+   "delta": 3,
    "trend": [
-    {
-     "timestamp": "2026-11-23 07:42:37",
-     "count": 33.0
-    },
     {
      "timestamp": "2026-11-23 21:27:33",
      "count": 34.0
@@ -1264,7 +1268,11 @@
     },
     {
      "timestamp": "2026-12-31 06:26:22",
-     "count": 73
+     "count": 73.0
+    },
+    {
+     "timestamp": "2026-12-31 17:14:50",
+     "count": 76
     }
    ]
   },
@@ -1273,10 +1281,6 @@
    "count": 100,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-23 21:27:33",
-     "count": 35.0
-    },
     {
      "timestamp": "2026-11-24 09:57:00",
      "count": 100.0
@@ -1511,6 +1515,10 @@
     },
     {
      "timestamp": "2026-12-31 06:26:22",
+     "count": 100.0
+    },
+    {
+     "timestamp": "2026-12-31 17:14:50",
      "count": 100
     }
    ]
@@ -1518,12 +1526,8 @@
   {
    "topic": "communities strike oil",
    "count": 72,
-   "delta": 2,
+   "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-23 07:42:37",
-     "count": 28.0
-    },
     {
      "timestamp": "2026-11-23 21:27:33",
      "count": 30.0
@@ -1758,6 +1762,10 @@
     },
     {
      "timestamp": "2026-12-31 06:26:22",
+     "count": 72.0
+    },
+    {
+     "timestamp": "2026-12-31 17:14:50",
      "count": 72
     }
    ]
@@ -1767,10 +1775,6 @@
    "count": 0,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-23 21:27:33",
-     "count": 0.0
-    },
     {
      "timestamp": "2026-11-24 09:57:00",
      "count": 0.0
@@ -2005,6 +2009,10 @@
     },
     {
      "timestamp": "2026-12-31 06:26:22",
+     "count": 0.0
+    },
+    {
+     "timestamp": "2026-12-31 17:14:50",
      "count": 0
     }
    ]
@@ -2014,10 +2022,6 @@
    "count": 7,
    "delta": 0,
    "trend": [
-    {
-     "timestamp": "2026-11-23 21:27:33",
-     "count": 8.0
-    },
     {
      "timestamp": "2026-11-24 09:57:00",
      "count": 8.0
@@ -2252,6 +2256,10 @@
     },
     {
      "timestamp": "2026-12-31 06:26:22",
+     "count": 7.0
+    },
+    {
+     "timestamp": "2026-12-31 17:14:50",
      "count": 7
     }
    ]
