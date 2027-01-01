@@ -755,3 +755,10 @@ timestamp,type,name,value,pct_vs_avg,pct_vs_last,avg
 2027-01-01 17:27:50,news,communities strike oil,75,,,
 2027-01-01 17:27:50,news,lis westcott,0,,,
 2027-01-01 17:27:50,news,wael sawan australia,7,,,
+2027-01-01 23:41:22,stock,WDS,21.99,-0.05,0.0,22.0
+2027-01-01 23:41:22,stock,SHEL,99.26,5.25,0.0,94.31
+2027-01-01 23:41:22,news,LNG production offshore,75,,,
+2027-01-01 23:41:22,news,gas accident 2026,100,,,
+2027-01-01 23:41:22,news,communities strike oil,75,,,
+2027-01-01 23:41:22,news,lis westcott,0,,,
+2027-01-01 23:41:22,news,wael sawan australia,,,,
